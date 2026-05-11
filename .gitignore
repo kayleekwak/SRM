@@ -5,7 +5,9 @@
 *.slx.r*
 *.mdl.r*
 
-*.wav*
+
+genres_original
+images_original
 
 # Derived content-obscured files
 *.p
